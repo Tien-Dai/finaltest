@@ -1,0 +1,182 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7fa;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.btnStart {
+    background: #22c55e;
+    color: white;
+    padding: 10px 24px;
+    border-radius: 6px;
+    border: none;
+    font-size: 18px;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+.game-container {
+    display: flex;
+    gap: 20px;
+}
+
+.board  {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(4, 120px);
+    grid-gap: 12px;
+}
+
+.cell {
+    width: 120px;
+    height: 120px;
+    border-radius: 12px;
+    font-size: 26px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    user-select: none;
+}
+
+.box1 {
+    background: #d9fce2;
+    color: green;
+}
+
+.box2 {
+    background: #ffe0e0;
+    color: rgb(243, 163, 176)
+}
+
+.box3 {
+    background: #d9e8ff;
+    color: rgb(148, 169, 241);
+}
+
+.box4 {
+    background: #efe6ff;
+    color: #df85eb;
+}
+
+.box5 {
+    background: #fff4bf;
+    color: rgb(231, 174, 99);
+}
+
+.box6 {
+    background: #ffddf1;
+    color: #f371bd;
+}
+
+.box7 {
+    background: #dcecff;
+    color: rgb(148, 169, 241);
+}
+
+.box8 {
+    background: #e8e8e8;
+    color: gray;
+}
+
+.box9 {
+    background: #d6ffe6;
+    color: green;
+}
+.alert{
+    width: 500px;
+    height: 500px;
+}
+
+.box10 {
+    background: #ffe7b8;
+    color: rgb(231, 174, 99);
+}
+
+.box11 {
+    background: #e6f7af;
+    color: rgb(133, 240, 72);
+}
+
+.box12 {
+    background: #0c0c0c ;
+    color: white;
+}
+
+.panel {
+    width: 170px;
+    padding: 15px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    height: fit-content;
+}
+
+.clock-title {
+    text-align: center;
+    font-size: 18px;
+    margin-bottom: 6px;
+}
+
+.timer{
+    text-align: center;
+    background: #d9fce2;
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.move-guide {
+    text-align: center;
+    
+}
+
+.guide-box {
+    height: auto;
+    width: 120px;
+    background: #6d6b6b;
+    padding: 10px;
+    border-radius: 8px;
+    display: inline-block;
+    margin-top: 6px;
+    color: #fff;
+   
+}
+
+.historyTable {
+    width: 90%;
+    margin-top: 40px;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th,
+td {
+    padding: 12px;
+    border-bottom: 1px solid #e5e7eb;
+    text-align: center;
+}
+
+th {
+    background: #f1f5f9;
+}

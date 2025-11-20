@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="./style.css">
+<title></title>
+</head>
+<body>
+
+<button class="btnStart" id="startButton">Bắt đầu</button>
+
+<div class="game-container">
+
+    <div class="board" id="gameBoard">
+        <div class="grid">
+            <div class="cell box1" data-pos="0">1</div>
+            <div class="cell box2" data-pos="1">2</div>
+            <div class="cell box3" data-pos="2">3</div>
+            <div class="cell box4" data-pos="3">4</div>
+            <div class="cell box5" data-pos="4">5</div>
+            <div class="cell box6" data-pos="5">6</div>
+            <div class="cell box7" data-pos="6">7</div>
+            <div class="cell box8" data-pos="7">8</div>
+            <div class="cell box9" data-pos="8">9</div>
+            <div class="cell box10" data-pos="9">10</div>
+            <div class="cell box11" data-pos="10">11</div>
+            <div class="cell box12 black-cell" data-pos="11"></div> 
+        </div>
+    </div>
+
+    <div class="panel">
+        <div class="clock-title">Đồng Hồ</div>
+        <div class="timer" id="timer">00:00</div> 
+
+        <div class="move-guide">
+            <strong>Hướng dẫn di chuyển </strong>
+            <div class="guide-box">
+                ↑<br>
+                ← ↓ →<br><br>
+                W<br>
+                A S D
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="historyTable">
+    <h3 style="text-align:center;">Lịch Sử Lượt Chơi</h3>
+
+    <table id="historyTable">
+        <thead>
+            <tr>
+                <th>#</th>
+                <th>Bước đi</th>
+                <th>Thời gian</th>
+            </tr>
+        </thead>
+        <tbody id="historyBody"> 
+        </tbody>
+    </table>
+</div>
+<script src="./script.js"></script>
+</body>
+</html>
